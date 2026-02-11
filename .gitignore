@@ -1,0 +1,12 @@
+# OS / editor
+.DS_Store
+*.swp
+*.tmp
+
+# Logs
+*.log
+
+# Archives
+*.zip
+*.tar
+*.gz
